@@ -1,0 +1,1 @@
+Hello! I am Bettina Mariel J. Bautista, a BSIT 2-C student who is still learning and improving my skills in technology, exploring programming and basic system development, and in my free time I enjoy singing, cooking, and reading while continuing to grow step by step in the field of IT.
